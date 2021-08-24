@@ -1,1 +1,1 @@
-Welcome to the sudoku.js wiki!
+[main](https://github.com/happy-func/sudoku.js/wiki/main)
